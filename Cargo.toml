@@ -1,0 +1,9 @@
+[package]
+name = "obok"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+mimalloc = { version = "*", features = ["v3"] }
+core_affinity = { version = "*" }
+rand = "0.10.0-rc.6"
